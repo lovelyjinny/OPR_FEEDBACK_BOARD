@@ -2,9 +2,9 @@
  "board": "feedback",
  "stage": 1,
  "unit": "M",
- "asof": "2026-12-11",
- "generated": "2026-12-11 10:47:56",
- "source": "발주관리(2026) 08/19 · 재고 12/10 · 매출 DB 12/11 10:44",
+ "asof": "2026-12-12",
+ "generated": "2026-12-12 21:09:19",
+ "source": "발주관리(2026) 08/19 · 재고 12/11 · 매출 DB 12/12 21:04",
  "key": [
   {
    "name": "26SS 여성 매입 달성",
@@ -22,16 +22,16 @@
  "blocked": [
   {
    "what": "26SS 여성 — 계획 범위(픽스만? 1~8월?) 확인 필요",
-   "size": 5010,
+   "size": 5012,
    "unit": "M",
-   "size_text": "5,010M",
+   "size_text": "5,012M",
    "deadline": null
   },
   {
    "what": "26SS 아동 — 계획 없음",
-   "size": 3224,
+   "size": 3225,
    "unit": "M",
-   "size_text": "3,224M",
+   "size_text": "3,225M",
    "deadline": null
   },
   {
